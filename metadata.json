@@ -1,0 +1,6 @@
+{
+  "name": "Local Harvest Market",
+  "description": "An interactive farm-to-table marketplace connecting local farmers directly with neighborhood consumers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
